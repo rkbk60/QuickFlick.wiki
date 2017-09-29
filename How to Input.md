@@ -1,5 +1,5 @@
 You can input with tap or flick.  
-If you want to check keymap, see [Here](keymap.md).
+If you want to check keymap, see [Here](keymap).
 
 <a id="1"></a>
 ## Multi phase flick
@@ -11,7 +11,7 @@ You can check flicking state(direction, distance level) in *Flick Indicator* loc
 Indicator shows direction with hue, distance level with transparent of color.  
 
 ### Change flick sensitivity
-You can change flick sensitivity in [Settings > Horizontal/Vertical Flick Threshold](Settings.md#1).
+You can change flick sensitivity in [Settings > Horizontal/Vertical Flick Threshold](Settings#1).
 
 <a id="2"></a>
 ## Canceling with multi tap
@@ -20,4 +20,4 @@ QuickFlick has now two functions to control input.
 * **Flick reseter**: Reset flicking state with multi tap.
 * **Input canceler**: Cancel input with twice tap.
 
-These functions are able to toggle on-off in [Settings > Multi tap settings](Settings.md#2)
+These functions are able to toggle on-off in [Settings > Multi tap settings](Settings#2)

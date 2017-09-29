@@ -14,7 +14,7 @@ Each Modifier keys have 3 modes.
 (ex. type:`<Ctrl:LOCK>abc` --> `<C-a><C-b><C-c>`)
 
 ## Control
-See [Keymap](Keymap.md), and you may find that QucikFlick has two way to control mode.
+See [Keymap](Keymap), and you may find that QucikFlick has two way to control mode.
 * **Ctrl/Alt/Meta**: toggle ON <--\> OFF (<-- LOCK)
 * **Ctrl/Alt/Meta Lock**: toggle OFF <--\> LOCK (<-- ON)
 
