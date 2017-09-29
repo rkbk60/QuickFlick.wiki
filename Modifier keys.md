@@ -1,0 +1,26 @@
+Now QuickFlick has 3 modifier key(Ctrl/Alt/Meta).  
+These keys can use in terminal emulator, code editor, and other apps which have TextView.  
+
+**NOTE:**  
+This app does *NOT* provide Cut/Copy/Paste functions.
+
+## Mode
+Each Modifier keys have 3 modes.
+
+* **OFF**: Default. do nothing.
+* **ON**: press modifier key once when you input char or number.  
+(ex. type:`<Ctrl:ON>abc` --> `<C-a>bc`)
+* **LOCK**: keep pressing modifire key.  
+(ex. type:`<Ctrl:LOCK>abc` --> `<C-a><C-b><C-c>`)
+
+## Control
+See [Keymap](Keymap.md), and you may find that QucikFlick has two way to control mode.
+* **Ctrl/Alt/Meta**: toggle ON <--\> OFF (<-- LOCK)
+* **Ctrl/Alt/Meta Lock**: toggle OFF <--\> LOCK (<-- ON)
+
+## Check mode
+If these keys turn ON or LOCK, key label change lower to upper.   
+(Meta: m-->M, Ctrl: c-->C, Alt: a-->A)  
+
+**NOTE:**  
+Now there are no way to judge ON/LOCK. Please wait.
