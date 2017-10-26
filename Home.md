@@ -6,3 +6,6 @@
 [2. Keymap](Keymap)  
 [3. Modifier keys](Modifier-keys)  
 [4. Settings](Settings)
+
+Translated:
+    [日本語/Japanese](japanese)
