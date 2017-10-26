@@ -19,8 +19,8 @@ See [Keymap](Keymap), and you may find that QucikFlick has two way to control mo
 * **Ctrl/Alt/Meta Lock**: toggle OFF <--\> LOCK (<-- ON)
 
 ## Check mode
-If these keys turn ON or LOCK, key label changes lower to upper.   
+If these keys turn ON, key label changes lower to upper.   
 (Meta: m-->M, Ctrl: c-->C, Alt: a-->A)  
 
-**NOTE:**  
-Now there are no way to judge ON/LOCK. Please wait.
+If LOCK mode, add _underbar_.  
+(ex: CtrlON: C, CtrlLOCK: <u>C</u>)

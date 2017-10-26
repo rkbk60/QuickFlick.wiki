@@ -1,7 +1,7 @@
 ## Access to Settings
 There are 2 ways to access to Settings View.
-1. Home Screen > QuickFlick app icon (**Recommend**)
-2. Home Screen > Settings > Languages & input > Virtual Keyboard > QuickFlick
+1. Home Screen > QuickFlick app icon **(Recommend)**
+2. Home Screen > Settings > Languages & input > Virtual Keyboard > QuickFlick (Android 7)
 
 <a id="1"></a>
 ## Horizontal/Vertical Flick Threshold
@@ -20,6 +20,14 @@ Switch on-off of these input control functions.
 * **Input Cancel**
 
 If you want to know these functions detail, see [Control with Multi tap](How to Input#2).
+
+<a id="3"></a>
+## Appearance
+You can change keyboard appearance from here.
+
+### Indicator theme
+- Base(base on OneDark/OneLight)
+- Lime(base on Monokai)
 
 <a id="99"></a>
 ## Note
