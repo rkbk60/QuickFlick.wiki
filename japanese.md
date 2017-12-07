@@ -7,23 +7,23 @@ I am Japanese, so this page could have more accurate information.
 ## 目次
 [0. 導入](#initializing)  
 [1. 入力について](#how_to_input)  
-[&emsp;1.1 多段階フリック](#multi_phase_flick)  
-[&emsp;1.2 フリックインジケーター](#flick_indicator)  
-[&emsp;1.3 マルチタップによる入力制御](#canceling_with_multi_tap)  
+&emsp;[1.1 多段階フリック](#multi_phase_flick)  
+&emsp;[1.2 フリックインジケーター](#flick_indicator)  
+&emsp;[1.3 マルチタップによる入力制御](#canceling_with_multi_tap)  
 [2. キーマップ](#keymap)  
 [3. 方向キー](#arrow_key)  
 [4. Fnキー](#fn_key)  
 [5. 修飾キー](#mod_key)  
 [6. 設定](#settings)  
-[&emsp;6.1 Horizontal/Vertical Flick Threshold](#setting_threshold)  
-[&emsp;6.2 Multi tap settings](#setting_mtc)  
-[&emsp;6.3 Appearance](#setting_appearance)  
+&emsp;[6.1 Horizontal/Vertical Flick Threshold](#setting_threshold)  
+&emsp;[6.2 Multi tap settings](#setting_mtc)  
+&emsp;[6.3 Appearance](#setting_appearance)  
 [7. その他](#other)  
 
 
 <a id="initializing"></a>
 ## 0. 導入
-Google Playストアより、当アプリ(QuickFlick Keyboard)をダウンロードしてください。  
+Google Playストアより、当アプリ([QuickFlick Keyboard](https://play.google.com/store/apps/details?id=com.rkbk60.quickflick))をダウンロードしてください。  
 その後、設定 > 言語と入力 > 仮想キーボード > キーボードを管理 からQuickFlickの有効化を行ってください。
 
 
@@ -68,12 +68,10 @@ QuickFlickではより少ないタップ数での入力を実現するため、�
 <a id="arrow_key"></a>
 ## 3. 方向キー
 `arw mode`をフリックせずに入力すると、方向キーのモードを切り替えることができます。  
-モードは以下の3種類があります。
-- **awr**: 連続入力のできない方向キーです。
-- **pmv**: PageUp/Down, Home, Endのそれぞれを入力できます。
-- **ARW**: 連続入力が可能な方向キーです。後の実装で **arw** モードに統合される予定です。
+モードは以下の2種類があります。
+- **Awr**: 連続入力も可能な方向キーです。この状態のみ、フリックをするだけで入力が可能です。
+- **Pmv**: PageUp/Down, Home, Endのそれぞれを入力できます。
 
-各モードは **arw** → **pmv** → **ARW** の順に変更されます。  
 なお、各モードにおけるキーマップは以下の通りです。
 
 <img src="keymap_arrow.png" width="60%"/>
@@ -81,10 +79,10 @@ QuickFlickではより少ないタップ数での入力を実現するため、�
 <a id="fn_key"></a>
 ## 4. Fnキー
 バージョン1.3現在、QuickFlickは左右どちらかにF1~F12キー(以降Fnキー)を配置しています。  
-またこれらのキーどれかを上下どちらかにフリックすることで、Fnキーの左右配置を入れ替えることができます。  
+またこれらのキーで上下どちらかにフリックすることで、Fnキーの左右配置を入れ替えることができます。  
 以下にFnキーのキーマップを示します。
 
-<img src="keymap_fn.png" width="60%"/>
+<img src="keymap_fn.png" width="40%"/>
 
 <a id="mod_key"></a>
 ## 5. 修飾キー
@@ -94,13 +92,13 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 - **ON**: キーが押下された状態で、大文字で表現されます。  
 非修飾キーを入力するとOFFになります。  
 ( `<Ctrl>abc` → `<C-a> b c` )
-- **LOCK**: キーが押下された状態で、下線付きの大文字で表現されます。  
+- **LOCK**: キーが押下された状態で、<u>下線付きの大文字</u>で表現されます。  
 非修飾キーを入力してもOFFになりません。  
 ( `<Ctrl-Lock>abc` → `<C-a> <C-b> <C-c>` )
 
 <a id="settings"></a>
 ## 6. 設定
-バージョン1.3現在、以下の設定が利用できます。
+バージョン1.4現在、以下の設定が利用できます。
 
 <a id="setting_threshold"></a>
 ### 6.1 Horizontal/Vertical Flick Threshold
@@ -121,7 +119,7 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 <a id="setting_appearance"></a>
 ### 6.3 Appearance
 キーボードの見た目を変更できます。  
-- **Indicator theme**: フリックインジケーターの配色を変更します。
+- **Indicator theme**: フリックインジケーターの表示パターンを変更します。
 
 この他、キーの高さと背景色の設定実装を検討しています。
 
