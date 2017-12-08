@@ -2,7 +2,7 @@ Now QuickFlick has 3 modifier key(Ctrl/Alt/Meta).
 These keys can use in terminal emulator, code editor, and other apps which have any input field.  
 
 **NOTE:**  
-This app does *NOT* provide Cut/Copy/Paste functions.
+This app does *NOT* provide Cut/Copy/Paste/Redo/Undo functions.
 
 ## Mode
 Each Modifier keys have 3 modes.
@@ -22,5 +22,5 @@ See [Keymap](Keymap), and you may find that QucikFlick has two way to control mo
 If these keys turn ON, key label changes lower to upper.   
 (Meta: m-->M, Ctrl: c-->C, Alt: a-->A)  
 
-If LOCK mode, add _underbar_.  
-(ex: CtrlON: C, CtrlLOCK: <u>C</u>)
+If LOCK mode, add <u>underbar</u>.  
+(ex. CtrlON: C, CtrlLOCK: <u>C</u>)

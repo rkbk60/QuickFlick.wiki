@@ -28,6 +28,7 @@ You can change keyboard appearance from here.
 ### Indicator theme
 - Base(base on OneDark/OneLight)
 - Lime(base on Monokai)
+- Morse(base on morse signal, for someone using grayscale)
 
 <a id="99"></a>
 ## Note

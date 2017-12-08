@@ -11,17 +11,14 @@ Code which in green background can input with tap.
 If you tap `arw mode` without flick, you can toggle arrow-key modes.
 
 ### Arrow key mode
-Arrow key has 3 modes.
+Arrow key has 2 modes.
 
-* **DEFAULT** (arw): normal unrepeatable arrow key.
-* **PAGE-MOVE** (pmv): can input *Page-Up/Down*, *Home*, and *End* (unrepeatable).
-* **REPEATING** (ARW): normal repeatable arrow key.
+* **DEFAULT** (Arw): can input direction only with flick(repeatable).
+* **PAGE-MOVE** (Pmv): can input *Page-Up/Down*, *Home*, and *End* (unrepeatable).
 
 Here is keymap of each modes:
 
-<img src="keymap_arrow.png" width="60%"/>
-
-Each modes change: arw --> pmv --> ARW --> arw --> ...
+<img src="keymap_arrow.png" width="40%"/>
 
 <a id="2"></a>
 ## Adjustment

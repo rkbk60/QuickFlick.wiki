@@ -1,8 +1,7 @@
 Explain how to use QuickFlick.
 
 ## Download
-Download QuickFlick from Google Play Store.  
-App name is *QuickFlick Keyboard*.
+QuickFlick(QuickFlick Keyboard) can download on [Google Play](https://play.google.com/store/apps/details?id=com.rkbk60.quickflick).  
 
 ## Enable Keyboard
 In Android 7, `Home Screen > Settings > Languages & input > Virtual Keyboard > Manage keyboards`
