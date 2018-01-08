@@ -2,7 +2,7 @@
 QuickFlickの日本語版Wikiです。  
 作者が日本人のため、こちらの情報が正確である可能性が高いです。  
 Here is QuickFlick Japanese Wiki.  
-I am Japanese, so this page could have more accurate information.  
+I am Japanese, so this page could have accurate information.  
 
 ## 目次
 [0. 導入](#initializing)  
@@ -37,7 +37,7 @@ Google Playストアより、当アプリ([QuickFlick Keyboard](https://play.goo
 ### 1.1 多段階フリック
 QuickFlickではより少ないタップ数での入力を実現するため、多段階フリックを実装しています。  
 タップした箇所からの方向および段階的な距離によって入力する文字を変えることができます。  
-一般的に、タップのみでは数字を、少距離でのフリックでは大文字を、それ以上であれば小文字を入力できます。
+ほとんどのキーでは、タップのみで数字を、小距離でのフリックで大文字を、それ以上であれば小文字を入力できます。
 
 なお、フリック感度は設定によって変えることができます。  
 詳しくはこちらをご確認ください。  
@@ -69,7 +69,7 @@ QuickFlickではより少ないタップ数での入力を実現するため、�
 ## 3. 方向キー
 `arw mode`をフリックせずに入力すると、方向キーのモードを切り替えることができます。  
 モードは以下の2種類があります。
-- **Awr**: 連続入力も可能な方向キーです。この状態のみ、フリックをするだけで入力が可能です。
+- **Awr**: 連続入力も可能な方向キーです。この状態ではフリックをするだけで入力が可能です。
 - **Pmv**: PageUp/Down, Home, Endのそれぞれを入力できます。
 
 なお、各モードにおけるキーマップは以下の通りです。
@@ -101,9 +101,9 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 バージョン1.4現在、以下の設定が利用できます。
 
 <a id="setting_threshold"></a>
-### 6.1 Horizontal/Vertical Flick Threshold
-多段階フリックのフリック感度を、thou単位(thou = ミリインチ)で設定できます。
-- **1st threshold**: タップ/フリックの判定に使用される値です。
+### 6.1 Horizontal/Vertical flick threshold
+多段階フリックのフリック感度(閾値)を、thou単位(thou = ミリインチ)で設定できます。
+- **1st threshold**: タップ/フリックの判定に使用される値です。この距離未満のフリックはタップとみなされます。
 - **2nd threshold**: フリックレベルの判定に使用される値です。この値を超える度にフリックレベルが加算され、入力できる文字が変化します。
 
 <a id="setting_mtc"></a>
@@ -114,7 +114,7 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 - **Input canceler**
 
 各機能の説明はこちらをご確認ください。  
-→ [マルチタップによる入力制御](#canceling_with_multi_tap)
+→ [入力について > マルチタップによる入力制御](#canceling_with_multi_tap)
 
 <a id="setting_appearance"></a>
 ### 6.3 Appearance
