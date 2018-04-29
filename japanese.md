@@ -79,7 +79,7 @@ QuickFlickではより少ないタップ数での入力を実現するため、�
 <a id="fn_key"></a>
 ## 4. Fnキー
 バージョン1.3現在、QuickFlickは左右どちらかにF1~F12キー(以降Fnキー)を配置しています。  
-またこれらのキーで上下どちらかにフリックすることで、Fnキーの左右配置を入れ替えることができます。  
+またこれらのキーで上下どちらかにフリックすることで、Fnキーの左右配置を入れ替えることができます(この切り替えは設定画面からも可能です)。  
 以下にFnキーのキーマップを示します。
 
 <img src="keymap_fn.png" width="40%"/>
@@ -98,7 +98,7 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 
 <a id="settings"></a>
 ## 6. 設定
-バージョン1.4現在、以下の設定が利用できます。
+バージョン1.5現在、以下の設定が利用できます。
 
 <a id="setting_threshold"></a>
 ### 6.1 Horizontal/Vertical flick threshold
@@ -119,6 +119,7 @@ QuickFlickはCtrl/Alt/Metaの3種類の修飾キーを実装しています。
 <a id="setting_appearance"></a>
 ### 6.3 Appearance
 キーボードの見た目を変更できます。  
+- **Toggle layout to right**: キーボードのレイアウトを変えます。
 - **Indicator theme**: フリックインジケーターの表示パターンを変更します。
 
 この他、キーの高さと背景色の設定実装を検討しています。

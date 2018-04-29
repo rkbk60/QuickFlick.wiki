@@ -25,6 +25,11 @@ If you want to know these functions detail, see [Control with Multi tap](How to 
 ## Appearance
 You can change keyboard appearance from here.
 
+### Toggle layout to right
+If you turn this preference on, keyboard layout changes to input easily for right hand.  
+It can also change from keyboard directory.  
+(check: [Keymap > Adjustment](Keymap#2))
+
 ### Indicator theme
 - Base(base on OneDark/OneLight)
 - Lime(base on Monokai)

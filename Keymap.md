@@ -24,6 +24,8 @@ Here is keymap of each modes:
 ## Adjustment
  QuickFlick shows keys which can input function key(*F1~F12*) and can toggle keyboard adjustment in left or right keyboard edge.  
 You can input *F1~F12* key with tap or flick left/right, and can change adjustment with up/down flick.  
+It can also change in settings activity.  
+(check: [Settings > Appearance](Settings#3))
 
 <img src="keymap_fn.png" width="60%"/>
 
