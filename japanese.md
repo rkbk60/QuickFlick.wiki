@@ -41,7 +41,7 @@ QuickFlickではより少ないタップ数での入力を実現するため、�
 
 なお、フリック感度は設定によって変えることができます。  
 詳しくはこちらをご確認ください。  
-→ [設定 > Horizontal/Vertical Flick Threshold](#setting_threshold)
+→ [設定 > Horizontal/Vertical Flick Sensitivity](#setting_threshold)
 
 <a id="flick_indicator"></a>
 ### 1.2 フリックインジケーター
