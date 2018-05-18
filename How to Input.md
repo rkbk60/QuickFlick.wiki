@@ -1,5 +1,5 @@
 You can input with tap or flick.  
-If you want to check keymap, see [Here](keymap).
+If you want to check keymap, see [Here](Keymap).
 
 <a id="1"></a>
 ## Multi phase flick
