@@ -43,7 +43,3 @@ It can also change from keyboard directory.
 
 ### Use keyboard footer
 If you feel bad to fling lower keys on landscape, then you should turn on to lift keyboard.
-
-<a id="99"></a>
-## Note
-* You can't change key adjustment from here. Check [Keymap > Adjustment](Keymap#2).
