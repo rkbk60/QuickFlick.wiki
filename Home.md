@@ -7,5 +7,9 @@
 [3. Modifier keys](Modifier-keys)  
 [4. Settings](Settings)
 
-Translated:
-    [日本語/Japanese](japanese)
+## Translated:
+[日本語/Japanese](japanese)
+
+## Contact:
+- GitHub Issue: https://github.com/rkbk60
+- Twitter: @rkbk60
