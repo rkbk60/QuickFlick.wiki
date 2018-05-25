@@ -33,7 +33,7 @@ You can change keyboard appearance from here.
 - Lime(base on Monokai)
 - Morse(base on morse signal, for someone using grayscale)
 
-### Keyboard Height
+### Height in portrait/landscape
 You can change keyboard height here.
 
 ### Toggle layout to right
