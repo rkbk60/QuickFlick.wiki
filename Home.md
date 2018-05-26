@@ -11,5 +11,5 @@
 [日本語/Japanese](japanese)
 
 ## Contact:
-- GitHub Issue: https://github.com/rkbk60
+- GitHub Issue: https://github.com/rkbk60/QuickFlick/issues
 - Twitter: @rkbk60
